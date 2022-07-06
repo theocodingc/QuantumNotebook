@@ -1,0 +1,14 @@
+# temporary Python build artifacts
+*.pyc
+__pycache__/
+
+# ephemeral buckets for note drafts
+secrets/
+logs/
+*.log
+
+AGENTS.md
+
+# directories for quick experiments
+build/
+temp_notes/
