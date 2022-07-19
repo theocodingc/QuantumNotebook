@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Phase drift note",
+    "body": "Small drift observed in the qubit-phase meter while looping nights.",
+    "tags": ["observation", "measurement"],
+    "created_at": "2022-07-05T21:02:13"
+  },
+  {
+    "title": "Randomized pulse idea",
+    "body": "Sketched an idea to feed randomized pulses to a bot that learns when to log warnings.",
+    "tags": ["idea", "bot"],
+    "created_at": "2022-07-06T09:45:00"
+  }
+]
